@@ -1,33 +1,75 @@
+@keyframes slideUp {
+  0% {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
 body {
-    background-color: #3780d8;
+    background-color: rgb(86, 131, 206);
     margin: 0;
+    font-family: "Outfit", sans-serif;
 }
 
 header {
     width: 100%;
-    height: 200px;
+    height: 100px;
     position: sticky;
     top: 0;
-    background-image: url("assets/header.png");
+    background-image: url("assets/header.jpg");
     background-size: cover;
     background-repeat: no-repeat;
     background-position: center 15%;
     z-index: 1000;
 }
 
-nav {
+.navlinks {
   display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100px;
   list-style: none;
   margin: 0;
   padding: 0;
 }
 
-nav li a {
+.navlinks a {
   color: white;
   text-decoration: none;
-  padding: 14px 20px;
+  padding: 14px 40px;
+  font-size: 30px;
 }
 
-nav li a:hover {
-  color: #1c5090;
+.navlinks a:hover {
+  color: rgb(255, 189, 115);
+  height: 46px;
+}
+
+h1 {
+  color: white;
+  display: flex;
+  justify-content: center;
+  font-family: "Tomorrow", sans-serif;
+  font-size: 100px;
+  font-weight: 500;
+  animation: slideUp 1s ease-out forwards;
+  margin-top: 60px;
+  margin-bottom: 0;
+}
+
+h2 {
+  color: rgb(255, 189, 115);
+  display: flex;
+  justify-content: center;
+  animation: slideUp 1s ease-out forwards;
+  font-weight: 400;
+  font-size: 30px;
+}
+
+h1 + h2 {
+  margin-top: 8px;
 }
