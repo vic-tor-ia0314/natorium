@@ -1,25 +1,52 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Tomorrow:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">    <link rel="stylesheet" href="styles.css">
-    <title>Natorium</title>
-</head>
-<body>
-    <header>
-        <nav>
-            <ul class="navlinks">
-                <a href="home.html">Home</a>
-                <a href="discography.html">Discography</a>
-                <a href="performances.html">Performances</a>
-                <a href="about.html">About Us</a>
-            </ul>
-        </nav>
-    </header>
-    <h1>Welcome to the Natorium</h1>
-    <h2>An unofficial fanpage/shrine dedicated to Natori.</h2>
-</body>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Tomorrow:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">    <link rel="stylesheet" href="styles.css">
+        <title>Natorium</title>
+    </head>
+    <body>
+        <header>
+            <nav>
+                <ul class="navlinks">
+                    <a href="home.html">Home</a>
+                    <a href="discography.html">Discography</a>
+                    <a href="performances.html">Performances</a>
+                    <a href="about.html">About Us</a>
+                </ul>
+            </nav>
+        </header>
+        <h1>Welcome to the Natorium</h1>
+        <h2>An unofficial fanpage/shrine dedicated to Natori.</h2>
+        <div class="about">
+            <h2>About the Artist</h2>
+            <div class="column">
+                <p>natori (なとり) is a 23-year-old Japanese singer-songwriter (January 1, 2003) who first became active in 2021. His debut single, Overdose, is what pushed him to success and the start of his career as an artist.</p>
+                <p>He first started out under siritoriyowai records in 2022, then moved to be under Sony Music Labels in 2023, where he has stayed until now.</p>
+                <p>His zodiac sign is Aquarius. He likes sashimi and horror games. He has an older sister.</p>
+            </div>
+            <div class="column">
+                <div class="slider-container">
+                    <div class="slider-track" id="track">
+                        <img class="slide" src="assets/gallery1.webp" alt="gallery1">
+                        <img class="slide" src="assets/gallery2.jpg" alt="gallery2">
+                        <img class="slide" src="assets/gallery3.jpg" alt="gallery3">
+                        <img class="slide" src="assets/gallery4.webp" alt="gallery4">
+                        <img class="slide" src="assets/gallery5.jpg" alt="gallery5">
+                        <img class="slide" src="assets/gallery6.jpg" alt="gallery6">
+                        <img class="slide" src="assets/gallery7.jpg" alt="gallery7">
+                        <img class="slide" src="assets/gallery8.jpg" alt="gallery8">
+                        <img class="slide" src="assets/gallery9.jpg" alt="gallery9">
+                    </div>
+                    <button class="nav-btn prev" id="prevBtn">&#10094;</button>
+                    <button class="nav-btn next" id="nextBtn">&#10095;</button>
+                </div>
+            </div>
+        </div>
+        <script src="script.js"></script>
+    </body>
+</html>
